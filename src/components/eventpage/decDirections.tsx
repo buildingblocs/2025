@@ -10,23 +10,23 @@ export default function DirectionList() {
             directions: [
                 {
                     method: "Navigate to the School of Computing and Information Systems above ground and head to the glass enclosure with an escalator.",
-                    img: "/events/december/directions/CityHallDhobyGhaut1.png",
+                    img: "/2025/events/december/directions/CityHallDhobyGhaut1.png",
                 },
                 {
                     method: "Go down the escalator, and turn left.",
-                    img: "/events/december/directions/CityHallDhobyGhaut2.png",
+                    img: "/2025/events/december/directions/CityHallDhobyGhaut2.png",
                 },
                 {
                     method: "Follow the corridor and turn left.",
-                    img: "/events/december/directions/CityHallDhobyGhaut3.png",
+                    img: "/2025/events/december/directions/CityHallDhobyGhaut3.png",
                 },
                 {
                     method: "Walk straight ahead, until you see the seminar rooms on your right.",
-                    img: "/events/december/directions/CityHallDhobyGhaut4.png",
+                    img: "/2025/events/december/directions/CityHallDhobyGhaut4.png",
                 },
                 {
                     method: "You've arrived!",
-                    img: "/events/december/directions/CityHallDhobyGhaut5.png",
+                    img: "/2025/events/december/directions/CityHallDhobyGhaut5.png",
                 },
             ],
         },
@@ -35,23 +35,23 @@ export default function DirectionList() {
             directions: [
                 {
                     method: "Exit via Exit C and turn right, walking straight ahead.",
-                    img: "/events/december/directions/Bencoolen1.png",
+                    img: "/2025/events/december/directions/Bencoolen1.png",
                 },
                 {
                     method: "Turn to your right into the hallway as indicated by the arrow.",
-                    img: "/events/december/directions/Bencoolen2.png",
+                    img: "/2025/events/december/directions/Bencoolen2.png",
                 },
                 {
                     method: "Walk straight, where the nearest toilet from the conference room can be located. Turn left again down a smaller corridor.",
-                    img: "/events/december/directions/Bencoolen3.png",
+                    img: "/2025/events/december/directions/Bencoolen3.png",
                 },
                 {
                     method: "Walk straight ahead until you see the seminar rooms to your left.",
-                    img: "/events/december/directions/Bencoolen4.png",
+                    img: "/2025/events/december/directions/Bencoolen4.png",
                 },
                 {
                     method: "You've arrived!",
-                    img: "/events/december/directions/Bencoolen5.png",
+                    img: "/2025/events/december/directions/Bencoolen5.png",
                 },
             ],
         },
@@ -60,35 +60,35 @@ export default function DirectionList() {
             directions: [
                 {
                     method: "Exit via Exit C, turn right and walk straight ahead.",
-                    img: "/events/december/directions/BrasBasah1.png",
+                    img: "/2025/events/december/directions/BrasBasah1.png",
                 },
                 {
                     method: "Follow the corridor, turning right.",
-                    img: "/events/december/directions/BrasBasah2.png",
+                    img: "/2025/events/december/directions/BrasBasah2.png",
                 },
                 {
                     method: "Walk past the Starbucks, and keep navigating ahead.",
-                    img: "/events/december/directions/BrasBasah3.png",
+                    img: "/2025/events/december/directions/BrasBasah3.png",
                 },
                 {
                     method: "Walk straight down along the corridor, passing by Bencoolen MRT.",
-                    img: "/events/december/directions/BrasBasah4.png",
+                    img: "/2025/events/december/directions/BrasBasah4.png",
                 },
                 {
                     method: "Turn to your right into the hallway as indicated by the arrow.",
-                    img: "/events/december/directions/BrasBasah5.png",
+                    img: "/2025/events/december/directions/BrasBasah5.png",
                 },
                 {
                     method: "Walk straight, where the nearest toilet from the conference room can be located. Turn left again down a smaller corridor.",
-                    img: "/events/december/directions/BrasBasah6.png",
+                    img: "/2025/events/december/directions/BrasBasah6.png",
                 },
                 {
                     method: "Walk straight ahead until you see the seminar rooms to your left.",
-                    img: "/events/december/directions/BrasBasah7.png",
+                    img: "/2025/events/december/directions/BrasBasah7.png",
                 },
                 {
                     method: "You've arrived!",
-                    img: "/events/december/directions/BrasBasah8.png",
+                    img: "/2025/events/december/directions/BrasBasah8.png",
                 },
             ],
         },
@@ -97,19 +97,19 @@ export default function DirectionList() {
             directions: [
                 {
                     method: "Drop off at School of Computing and Information Systems 2 pick-up point. Head towards the basement via the escalator.",
-                    img: "/events/december/directions/dropoff1.png",
+                    img: "/2025/events/december/directions/dropoff1.png",
                 },
                 {
                     method: "Go through the door on your right.",
-                    img: "/events/december/directions/dropoff2.png",
+                    img: "/2025/events/december/directions/dropoff2.png",
                 },
                 {
                     method: "Once you are out of the door, turn left and head straight towards the seminar rooms, which will be on your left.",
-                    img: "/events/december/directions/dropoff3.png",
+                    img: "/2025/events/december/directions/dropoff3.png",
                 },
                 {
                     method: "You've arrived!",
-                    img: "/events/december/directions/dropoff4.png",
+                    img: "/2025/events/december/directions/dropoff4.png",
                 },
             ],
         },
